@@ -3,8 +3,8 @@
 -->
 
 <!--
-![SphenHe's GitHub stats](https://github-readme-stats.vercel.app/api?username=SphenHe&show_icons=true&theme=catppuccin_latte&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=reviews,prs_merged,prs_merged_percentage#gh-light-mode-only)
-![SphenHe's GitHub stats](https://github-readme-stats.vercel.app/api?username=SphenHe&show_icons=true&theme=calm&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=reviews,prs_merged,prs_merged_percentage#gh-dark-mode-only)
+![SphenHe's GitHub stats](https://github-stats-extended.vercel.app/api?username=SphenHe&show_icons=true&theme=catppuccin_latte&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=reviews,prs_merged,prs_merged_percentage#gh-light-mode-only)
+![SphenHe's GitHub stats](https://github-stats-extended.vercel.app/api?username=SphenHe&show_icons=true&theme=calm&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=reviews,prs_merged,prs_merged_percentage#gh-dark-mode-only)
 -->
 
 <picture>
